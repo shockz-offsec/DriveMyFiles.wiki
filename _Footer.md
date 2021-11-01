@@ -1,5 +1,4 @@
-This is a program for backing up files and folders from your computer to Google Drive using the API.
-
+This is a program to make backups of files and folders on your computer to Google Drive using the API, with the option to make unattended backups at your computer.
 
 Content & Features
 * [Content](https://github.com/jmlgomez73/DriveMyFiles/wiki)
