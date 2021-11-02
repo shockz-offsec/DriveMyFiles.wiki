@@ -5,7 +5,7 @@ Content & Features
 Requirements
 
 * [Requirements](https://github.com/jmlgomez73/DriveMyFiles/wiki/Requirements)
-  * [Requirements through Python](https://github.com/jmlgomez73/DriveMyFiles/wiki/Requirements#through-the-binary-just-keep-in-mind)
+  * [Through the binary](https://github.com/jmlgomez73/DriveMyFiles/wiki/Requirements#through-the-binary)
   * [Requirements through Python](https://github.com/jmlgomez73/DriveMyFiles/wiki/Requirements#requirements-through-python)
 * [Compatibility](https://github.com/jmlgomez73/DriveMyFiles/wiki/Compatibility)
 
