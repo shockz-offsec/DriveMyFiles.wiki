@@ -1,7 +1,13 @@
 This is the list of features so far:
 
-- Realizar recompilación, compresion y subida a la nube de diversos archivos / carpetas.
-- Ejecución periodica de dicho script (a elegir por desarrolladores: cron/crontab/windows)
-- Mostrar capacidad de la copia de seguridad local y en nube.
-- Eliminar copias de seguridad antiguas.
-- Barras de progreso
+- Simple authentication through OAuth 2.0 and copy/paste of a code.
+- File and/or folder selection via file explorer.
+- Backup of files directly to the Google Drive cloud.
+- Local metrics of number of files, folders and size.
+- Metrics of current space in the cloud.
+- File compression option.
+- Periodic automatic unattended execution of backups.
+- Automatic preservation of N backups files.
+- Automatic preservation of N number of backups in the cloud.
+- Download of backups from the cloud to the local hard disk.
+- Log
