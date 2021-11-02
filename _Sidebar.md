@@ -4,17 +4,17 @@ Content & Features
 
 Requirements
 
-* Requirements
-* Compatibility
+* [Requirements](https://github.com/jmlgomez73/DriveMyFiles/wiki/Requirements)
+* [Compatibility](https://github.com/jmlgomez73/DriveMyFiles/wiki/Compatibility)
 
 Getting Started
 
-* Instalation
-* Usage
+* [Instalation](https://github.com/jmlgomez73/DriveMyFiles/wiki/Instalation)
+* [Usage](https://github.com/jmlgomez73/DriveMyFiles/wiki/Usage)
 
 Project & Development
 
-* Components
-* Automatic Backup
-* License
+* [Components](https://github.com/jmlgomez73/DriveMyFiles/wiki/Components)
+* [Automatic Backup](https://github.com/jmlgomez73/DriveMyFiles/wiki/Automatic Backup)
+* [License](https://github.com/jmlgomez73/DriveMyFiles/wiki/License)
 
