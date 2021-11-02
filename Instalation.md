@@ -4,7 +4,7 @@ Solo descarga el último binario disponible en Releases
 
 ### Generic installation
 
-> It is essential to have **Python 3** installed and to have its path in the environment variables
+> It is essential to have **[Python 3](https://www.python.org/downloads/)** installed and to have its path in the environment variables
 
 <details open>
 	<summary><strong>Installation method </strong></summary>
