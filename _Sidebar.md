@@ -5,11 +5,15 @@ Content & Features
 Requirements
 
 * [Requirements](https://github.com/jmlgomez73/DriveMyFiles/wiki/Requirements)
+  * [Requirements through Python](https://github.com/jmlgomez73/DriveMyFiles/wiki/Requirements#through-the-binary-just-keep-in-mind)
+  * [Requirements through Python](https://github.com/jmlgomez73/DriveMyFiles/wiki/Requirements#requirements-through-python)
 * [Compatibility](https://github.com/jmlgomez73/DriveMyFiles/wiki/Compatibility)
 
 Getting Started
 
 * [Instalation](https://github.com/jmlgomez73/DriveMyFiles/wiki/Instalation)
+  * [Binary Instalation](https://github.com/jmlgomez73/DriveMyFiles/wiki/Instalation#binary-instalation)
+  * [Generic Instalation](https://github.com/jmlgomez73/DriveMyFiles/wiki/Instalation#generic-installation)
 * [Usage](https://github.com/jmlgomez73/DriveMyFiles/wiki/Usage)
 
 Project & Development
