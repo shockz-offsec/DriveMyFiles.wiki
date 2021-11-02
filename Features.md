@@ -1,5 +1,6 @@
 This is the list of features so far:
 
+- Intuitive UI
 - Simple authentication through OAuth 2.0 and copy/paste of a code.
 - File and/or folder selection via file explorer.
 - Backup of files directly to the Google Drive cloud.
