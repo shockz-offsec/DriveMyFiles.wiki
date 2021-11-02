@@ -12,4 +12,4 @@ This is the list of features so far:
 - Automatic preservation of N backups files.
 - Automatic preservation of N number of backups in the cloud.
 - Download of backups from the cloud to the local hard disk.
-- Log
+- Log Viewer
