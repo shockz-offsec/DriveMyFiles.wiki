@@ -12,11 +12,11 @@ Solo descarga el último binario disponible en Releases
 	<ul>
 		<li>Clone the repository</li>
 		<ul>
-			<li><code>~$ git clone --depth 1 https://github.com/jmlgomez73/DriveMyFiles.git</code></li>
+			<li><code>git clone --depth 1 https://github.com/jmlgomez73/DriveMyFiles.git</code></li>
 		</ul>
 		<li>Go to the newly created directory</li>
 		<ul>
-			<li><code>~$ cd airgeddon</code></li>
+			<li><code>~cd DriveMyFiles</code></li>
 		</ul>
 		<li>Install dependencies</li>
 		<ul>
