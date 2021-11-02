@@ -1,1 +1,1 @@
-DriveMyFiles funciona solo con sistemas Windows.
+DriveMyFiles works only with Windows systems.
