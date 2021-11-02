@@ -1,6 +1,6 @@
 Content & Features
 * [Content](https://github.com/jmlgomez73/DriveMyFiles/wiki)
-* Features
+* [Features](https://github.com/jmlgomez73/DriveMyFiles/wiki/Features)
 
 Requirements
 
