@@ -7,6 +7,7 @@ This is the list of features so far:
 - Local metrics of number of files, folders and size.
 - Metrics of current space in the cloud.
 - File compression option.
+- Persistence of the configuration and selected files.
 - Periodic automatic unattended execution of backups.
 - Automatic preservation of N backups files.
 - Automatic preservation of N number of backups in the cloud.
