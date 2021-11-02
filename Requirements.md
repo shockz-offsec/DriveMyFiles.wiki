@@ -1,8 +1,10 @@
-# Through the binary just keep in mind:
+# Through the binary
+
+Just keep in mind:
 
 * DriveMyFiles works only with Windows systems.
 
-# Requirements through Python:
+# Requirements through Python
 
 * Windows as operative system
 * Python 3 (Preferred version +3.9)
