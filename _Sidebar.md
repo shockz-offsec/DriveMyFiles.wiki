@@ -15,6 +15,6 @@ Getting Started
 Project & Development
 
 * [Components](https://github.com/jmlgomez73/DriveMyFiles/wiki/Components)
-* [Automatic Backup](https://github.com/jmlgomez73/DriveMyFiles/wiki/Automatic Backup)
+* [Automatic Backup](https://github.com/jmlgomez73/DriveMyFiles/wiki/AutomaticBackup)
 * [License](https://github.com/jmlgomez73/DriveMyFiles/wiki/License)
 
