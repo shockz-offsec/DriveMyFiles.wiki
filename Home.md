@@ -1,3 +1,7 @@
+<div align=center>
+<img src="https://user-images.githubusercontent.com/67438760/139964840-c2832cff-fbc6-4977-a733-f1c58bf58006.png">
+ </div>
+
 > This is a program for backing up files and folders from your computer to Google Drive using the API, with the option to make unattended backups automatically.
 
 Content & Features
