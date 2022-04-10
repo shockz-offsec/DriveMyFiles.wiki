@@ -6,7 +6,7 @@
 
 Content & Features
 * [Content](https://github.com/jmlgomez73/DriveMyFiles/wiki)
-* [Features](https://github.com/jmlgomez73/DriveMyFiles/wiki/Features)
+* [:fire:Features:fire:](https://github.com/jmlgomez73/DriveMyFiles/wiki/Features)
 
 Requirements
 
@@ -17,7 +17,7 @@ Requirements
 
 Getting Started
 
-* [Instalation](https://github.com/jmlgomez73/DriveMyFiles/wiki/Instalation)
+* [💿Instalation](https://github.com/jmlgomez73/DriveMyFiles/wiki/Instalation)
   * [Binary Instalation](https://github.com/jmlgomez73/DriveMyFiles/wiki/Instalation#binary-instalation)
   * [Generic Instalation](https://github.com/jmlgomez73/DriveMyFiles/wiki/Instalation#generic-installation)
 * [Usage](https://github.com/jmlgomez73/DriveMyFiles/wiki/Usage)
