@@ -21,5 +21,6 @@
 ├──Json configuration file.
 
 ## Json Config File
+For the management of the application's information, information in JSON format is serealized and deserialised.
 
 ![](https://user-images.githubusercontent.com/67438760/139963460-660e7dea-6305-48b5-85b4-64268404cf4c.png)
