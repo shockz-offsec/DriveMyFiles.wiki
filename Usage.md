@@ -71,6 +71,8 @@ If you right click on a directory/file you have selected you will have several o
 
 * Delete:Remove the directory/file so that it does not enter the backup
 * Edit:Update the selected directory/file with a new one
+
+
 ![2022-04-14 12_53_08-DriveMyFiles](https://user-images.githubusercontent.com/34187632/163377449-3b13a8bd-952a-4e3d-a6b5-bca0f03ca3de.png)
 
 
