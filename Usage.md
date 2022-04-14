@@ -69,7 +69,7 @@ We can review the application logs, with the option to clean the log.
 
 # How to perform a backup
 
-* Once your Google Drive account is linked to the app, select the files or directories you want to backup and save the paths.
+* Once your Google Drive account is linked to the app, select the files or directories you want to backup and save the paths (check the next section).
 * Choose whether you want to compress the files (**Highly recommeded**)
 * Press "Backup!"
 
@@ -77,6 +77,10 @@ We can review the application logs, with the option to clean the log.
 
 
 ## Configure List of selected directories and files to backup
+
+Pressing the "open target" button will open a file explorer, you can select 1 or several files or folders. Once selected press the "open" button, this will cause them to be written to the bottom bar of the list of selected folders in the main menu.
+Once they are there, just press the "save" button and the folders will be loaded and displayed in the path list, plus the size they occupy in the local metric area will be displayed.
+
 
 If you right click on a directory/file you have selected you will have several options:
 
