@@ -96,6 +96,7 @@ If you right click on a directory/file you have selected you will have several o
 
 ![2022-04-14 12_53_08-DriveMyFiles](https://user-images.githubusercontent.com/34187632/163377449-3b13a8bd-952a-4e3d-a6b5-bca0f03ca3de.png)
 
+> If you leave the main menu while making a backup, it will continue to be done in the background but the updated progress bar will not appear, this also happens if the application is closed
 
 ***
 
