@@ -102,7 +102,7 @@ Go to "Options Menu" in the lateral sidebar from the main menu and press the "Do
 
 * Select the backup you want to download (they are sorted from most recent to oldest)
 
-<img src="https://user-images.githubusercontent.com/67438760/163362512-234c72c2-1cc2-4e7d-ab30-fe979d6d08fb.png">
+<img src="https://user-images.githubusercontent.com/67438760/163365482-a94dbf4d-d71f-4ed1-b5e3-da8442261d1c.png">
 
 * Choose if you want to unzip the backup by checking the "Unzip" checkbox.
 * Press the "Download" button (you can cancel it by pressing the X)
