@@ -88,6 +88,8 @@ Once your Google Drive account is linked and you have selected your files, check
     * Ex: 2 2 0 means that the backup will be done every 2 days and 2 hours.
 * Press the "Save" Button
 
+***The "save" button enables automatic backup***
+
 ***To disable an automatic backup just uncheck the option***
 
 > It is not necessary to make a manual backup to enable this option, but the first time is recommended to check that there is no problem when making backups and everything is correct.
