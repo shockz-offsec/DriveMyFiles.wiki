@@ -1,5 +1,8 @@
 # Through the precompiled files
 
+Download the zip file [Link](https://github.com/jmlgomez73/DriveMyFiles/releases/tag/precompiled) and unzip it.
+Run drivemyfiles.exe
+
 Just keep in mind:
 
 * DriveMyFiles works only with Windows systems.
