@@ -1,4 +1,4 @@
-# Through the binary
+# Through the precompiled files
 
 Just keep in mind:
 
