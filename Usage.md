@@ -78,7 +78,15 @@ We can review the application logs, with the option to clean the log.
 
 ## Configure List of selected directories and files to backup
 
-Pressing the "open target" button will open a file explorer, you can select 1 or several files or folders. Once selected press the "open" button, this will cause them to be written to the bottom bar of the list of selected folders in the main menu.
+Pressing the "open target" button will open a file explorer, you can select 1 or several files or folders.
+
+![image](https://user-images.githubusercontent.com/67438760/163379886-4a878b22-bf20-428b-b23a-0fecaad29a68.png)
+
+Once selected press the "open" button, this will cause them to be written to the bottom bar of the list of selected folders in the main menu.
+
+![image](https://user-images.githubusercontent.com/67438760/163379814-149fb303-b72f-448d-b297-67397ad2373a.png)
+
+
 Once they are there, just press the "save" button and the folders will be loaded and displayed in the path list, plus the size they occupy in the local metric area will be displayed.
 
 
