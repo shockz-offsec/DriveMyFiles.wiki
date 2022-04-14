@@ -1,6 +1,6 @@
 ### Binary Instalation
 
-Solo descarga el último binario disponible en Releases
+Just download the latest binary available in Releases
 
 ### Generic installation
 
