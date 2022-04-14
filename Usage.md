@@ -39,11 +39,9 @@ In this menu we find 3 options:
 
 ### Download Backup Menu
 
-<img src="https://user-images.githubusercontent.com/67438760/139949282-31043b1d-1c23-4915-9746-5fc1534190c5.png">
+<img src="https://user-images.githubusercontent.com/67438760/163380195-e2865144-bee2-4699-8c9d-3028623cb69e.png">
 
-Here we will only have to select the backup to download, based on the date in which it was uploaded and click on the download button.
-
-There is also the option to unzip in case the backup is compressed.
+For more info go to [How to download my backups](https://github.com/jmlgomez73/DriveMyFiles/wiki/Usage#how-to-download-my-backups)
 
 ### Log viewer
 
@@ -126,7 +124,7 @@ Once your Google Drive account is linked and you have selected your files, check
 
 Go to "Options Menu" in the lateral sidebar from the main menu and press the "Download Backup" button
 
-* Select the backup you want to download (they are sorted from most recent to oldest)
+* Select the backup you want to to download, based on the date in which it was uploaded (they are sorted from most recent to oldest)
 
 <img src="https://user-images.githubusercontent.com/67438760/163365482-a94dbf4d-d71f-4ed1-b5e3-da8442261d1c.png">
 
