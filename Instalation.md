@@ -16,7 +16,7 @@ Solo descarga el último binario disponible en Releases
 		</ul>
 		<li>Go to the newly created directory</li>
 		<ul>
-			<li><code>~cd DriveMyFiles</code></li>
+			<li><code>cd DriveMyFiles</code></li>
 		</ul>
 		<li>Install dependencies</li>
 		<ul>
