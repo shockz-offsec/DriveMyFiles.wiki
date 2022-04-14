@@ -1,6 +1,6 @@
-### Binary Instalation
+### Precompiled Instalation
 
-Just download the latest binary available in Releases
+Just download the latest zip available in Releases
 
 ### Generic installation
 
