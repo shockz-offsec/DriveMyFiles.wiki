@@ -105,6 +105,6 @@ Go to "Options Menu" in the lateral sidebar from the main menu and press the "Do
 <img src="https://user-images.githubusercontent.com/67438760/163365482-a94dbf4d-d71f-4ed1-b5e3-da8442261d1c.png">
 
 * Choose if you want to unzip the backup by checking the "Unzip" checkbox.
-* Press the "Download" button (you can cancel it by pressing the X)
+* Press the "Download" button.
 
 > Downloads will be placed in the "Downloads" directory.
