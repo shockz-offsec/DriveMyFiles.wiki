@@ -69,7 +69,7 @@ We can review the application logs, with the option to clean the log.
 
 * Once your Google Drive account is linked to the app, select the files or directories you want to backup and save the paths.
 * Choose whether you want to compress the files (**Highly recommeded**)
-* Press "Backup!" (you can cancel it by pressing the X)
+* Press "Backup!"
 
 > Local backups are placed in the "Temp" directory.
 
