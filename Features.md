@@ -9,7 +9,7 @@ This is the list of features so far:
 - File compression option.
 - Persistence of the configuration and selected files.
 - Periodic automatic unattended execution of backups.
-- Automatic preservation of N backups files.
+- Automatic preservation of N local backups files.
 - Automatic preservation of N number of backups in the cloud.
 - Download of backups from the cloud to the local hard disk.
 - Log Viewer
